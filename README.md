@@ -50,18 +50,12 @@
 
 ## 📌 Featured Work
 
-### 🏋️ Rollpay
-
-A multi-tenant gym management SaaS: memberships, check-ins, billing and reporting for 60+ gyms from one codebase. The code is private, so here is what I built inside it.
-
-| Module | What It Does |
-|--------|--------------|
-| 🎙️ **Voice Commands** | Say where to go or what to filter, and the app opens the page, applies the filters and dates, and answers with the figure you asked for |
-| 🌍 **Multi-language** | A translation system that serves the whole app in English and Portuguese (Brazil and Portugal), with a check that catches missing text before release |
-| 📅 **Calendar** | One calendar for every class, with recurring schedules and class rules, built on both the front end and the API |
-| 📊 **Analytics** | A ground-up rewrite of the reporting pages, with date ranges, filters and charts gym owners read daily |
-| 🏠 **Home & Front Desk** | A redesigned home dashboard and a front-desk view for staff, backed by a new summary endpoint |
-| 🥋 **Affiliation Portal** | Tools for academy networks: directories, member academies and a custom-built node canvas with no diagram library |
+| Project | Description | Live |
+|---------|-------------|------|
+| **Rollpay** | Multi-tenant gym management SaaS live across 60+ gyms | Private |
+| **DineFlow** | Restaurant management SaaS platform | [dineflow-console.vercel.app](https://dineflow-console.vercel.app/) |
+| **CodeBook** | Developer knowledge & reference hub | [codeb0ok.vercel.app](https://codeb0ok.vercel.app/) |
+| **Criterion** | Real estate web application | [criterion-dun.vercel.app](https://criterion-dun.vercel.app/) |
 
 ## 📈 GitHub Activity
 
