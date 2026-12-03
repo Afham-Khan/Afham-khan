@@ -12,11 +12,11 @@
 
 💻 Full Stack Developer with a front-end core and a year of shipping to production. I take a feature from the design file to a working screen, wire it to the API, and stay with it until it holds up for the people who use it every day.
 
-- 🚀 Building **Rollpay**, a multi-tenant gym management SaaS live across **60+ gyms**, where I own the web app's front end: UI, state, API integration and structure
-- 🧩 I ship whole modules, not just screens: voice commands, a multi-language system, a recurring-class calendar, analytics and the home dashboard
-- 🛠️ Backend that keeps up with the front end: **Node.js** and **Express** APIs, **PostgreSQL** queries, schema changes and endpoints shaped around what the screen actually needs
-- 🎨 I care about what users actually notice: consistent spacing, light and dark themes, and screens that work on an old iPad kiosk as well as a new laptop
-- 🎮 Off the keyboard? Gaming, Tame Impala, or tuning a PC that was already running fine
+-  Building **Rollpay**, a multi-tenant gym management SaaS live across **60+ gyms**, where I own the web app's front end: UI, state, API integration and structure
+-  I ship whole modules, not just screens: voice commands, a multi-language system, a recurring-class calendar, analytics and the home dashboard
+-  Backend that keeps up with the front end: **Node.js** and **Express** APIs, **PostgreSQL** queries, schema changes and endpoints shaped around what the screen actually needs
+-  I care about what users actually notice: consistent spacing, light and dark themes, and screens that work on an old iPad kiosk as well as a new laptop
+-  Off the keyboard? Gaming, Tame Impala, or tuning a PC that was already running fine
 
 ## 🧰 Tech Stack
 
@@ -63,16 +63,15 @@
   <img src="https://streak-stats.demolab.com/?user=Afham-Khan&theme=github-dark-blue&hide_border=true" height="160" alt="GitHub Streak" />
 </div>
 
-## 🌱 Currently
-
-- Going deeper on the backend: API design, schema design and query performance in PostgreSQL
-- Building full-stack projects of my own to pin here next
-
 <br />
+
+---
 
 <div align="center">
   <i>💬 "The difference between working software and great software is in the details."</i>
 </div>
+
+---
 
 ## 📬 Let's Connect
 
